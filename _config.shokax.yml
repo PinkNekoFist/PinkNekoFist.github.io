@@ -1,5 +1,5 @@
 # ShokaX theme overrides; anything not set here falls back to node_modules/hexo-theme-shokax/_config.yml
-alternate: PinkNekoFist # Site headline
+alternate: "" # Empty: tab title is just the site title
 
 menu:
   home: / || home
@@ -27,3 +27,35 @@ reward:
 
 experiments:
   usingRelative: true # Allow local paths in source/_data/images.yml
+
+# Lighter click effect (theme default: 30 particles, 1.2-1.8s). Use scalars: theme config merge concatenates arrays
+fireworks:
+  enable: true
+  options:
+    excludeElements: ["a"]
+    particles:
+      - shape: circle
+        move: ["emit"]
+        easing: easeOutExpo
+        colors:
+          - "rgba(255,182,185,.9)"
+          - "rgba(250,227,217,.9)"
+          - "rgba(187,222,214,.9)"
+          - "rgba(138,198,209,.9)"
+        number: 10
+        duration: 800
+        shapeOptions:
+          radius: 15
+        moveOptions:
+          emitRadius: [25, 80] # default [50, 180]
+      - shape: circle
+        move: ["diffuse"]
+        easing: easeOutExpo
+        colors: ["#fff"]
+        number: 1
+        duration: 800
+        shapeOptions:
+          radius: 16
+          alpha: 0.5
+        moveOptions:
+          diffuseRadius: [40, 80] # default [80, 160]
