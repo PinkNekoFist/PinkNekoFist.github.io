@@ -24,3 +24,6 @@ footer:
 
 reward:
   enable: false # Hide the donation button under posts
+
+experiments:
+  usingRelative: true # Allow local paths in source/_data/images.yml
