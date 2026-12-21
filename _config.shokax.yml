@@ -59,3 +59,11 @@ fireworks:
           alpha: 0.5
         moveOptions:
           diffuseRadius: [40, 80] # default [80, 160]
+
+font:
+  global:
+    family: Chiron GoRound TC # Body text (rounded)
+  title:
+    family: Noto Serif TC # Post title
+  headings:
+    family: Noto Serif TC # H2/H3 (TC glyphs instead of theme's SC)
